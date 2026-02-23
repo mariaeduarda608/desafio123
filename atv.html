@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Desafios</title>
+</head>
+<body>
+
+    <!--DESAFIO 1-->
+    <h2>Validador de Senha</h2>
+    <form onsubmit="validarSenha(); return false;">
+        <label>Senha:</label>
+        <input type="password" id="senha1">
+        <br>
+        <label>Confirmar senha:</label>
+        <input type="password" id="senha2">
+        <br>
+        <button type="submit">Validar</button>
+    </form>
+    <p id="mensagemSenha"></p>
+
+    <!--DESAFIO 2-->
+    <h2>Promoção</h2>
+    <form onsubmit="verificarDesconto(); return false;">
+        <label>Idade:</label>
+        <input type="number" id="idadeDesconto">
+        <br>
+        <label>
+            <input type="checkbox" id="estudante">
+            Sou estudante
+        </label>
+        <br>
+        <button type="submit">Verificar</button>
+    </form>
+    <p id="mensagemDesconto"></p>
+
+    <!--DESAFIO 3-->
+    <h2>Bouncer</h2>
+    <form onsubmit="validarEntrada(); return false;">
+        <label>Nome:</label>
+        <input type="text" id="nomeBouncer">
+        <br>
+        <label>Idade:</label>
+        <input type="number" id="idadeBouncer">
+        <br>
+        <button type="submit">Entrar</button>
+    </form>
+    <p id="mensagemBouncer"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
